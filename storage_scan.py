@@ -23,11 +23,6 @@ CANDIDATES = [
 
     # Browser caches
     str(pathlib.Path.home() / 'Library' / 'Caches' / 'Google' / 'Chrome'),
-    str(pathlib.Path.home() / 'Library' / 'Caches' / 'com.apple.Safari'),
-
-    # Safari WebKit caches
-    str(pathlib.Path.home() / 'Library' / 'WebKit' / 'com.apple.Safari'),
-    str(pathlib.Path.home() / 'Library' / 'Caches' / 'Safari'),
 
     # Xcode junk (if installed)
     str(pathlib.Path.home() / 'Library' / 'Developer' / 'Xcode' / 'DerivedData'),
